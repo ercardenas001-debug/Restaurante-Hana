@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Evelyn Cardenas">
+
+    <title>Hana — Restaurante Japonés</title>
+
+    <link rel="icon" href="img/favicon.ico">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo">
+            <h1>Hana</h1>
+            <p>Sabores auténticos de Japón</p>
+        </div>
+
+        <nav class="nav">
+
+            <button class="nav-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-button">Inicio</a></li>
+                <li><a href="#menu" class="nav-button">Menú</a></li>
+                <li><a href="#about" class="nav-button">Acerca de</a></li>
+                <li><a href="#galeria" class="nav-button">Galería</a></li>
+                <li><a href="#testimonials" class="nav-button">Testimonios</a></li>
+                <li><a href="#productos" class="nav-button">Productos</a></li>
+
+                <li>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-vl1TmKU65LcaQuapzu3Rr_K4FxncmLQRFpFjZQkrIEaHag/viewform?usp=header"
+                        target="_blank"
+                        class="nav-button">
+                        Reservas
+                    </a>
+                </li>
+
+                <li><a href="#contacto" class="nav-button">Contacto</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- HERO -->
+
+        <section id="inicio" class="hero">
+
+            <div class="hero-content">
+
+                <h2>Bienvenido a Hana</h2>
+
+                <p>
+                    Disfruta sushi, ramen y más,
+                    en un ambiente inspirado en Japón.
+                </p>
+
+                <a href="#menu" class="btn">Ver Menú</a>
+
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-vl1TmKU65LcaQuapzu3Rr_K4FxncmLQRFpFjZQkrIEaHag/viewform?usp=header"
+                    target="_blank"
+                    class="btn">
+                    Reservar
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+
+        <section id="about" class="about-us">
+
+            <div class="about-content">
+
+                <img src="https://images.unsplash.com/photo-1608060146923-7b8ab13e22bb?q=80&w=687&auto=format&fit=crop"
+                    alt="Chefs preparando sushi">
+
+                <div class="about-text">
+
+                    <h2>Acerca de Hana</h2>
+
+                    <p>
+                        En Hana creemos que la comida es un arte.
+                        Nuestro equipo de chefs trabaja con ingredientes frescos
+                        y técnicas tradicionales japonesas para ofrecer
+                        una experiencia culinaria inolvidable.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MENU -->
+
+        <section id="menu" class="menu">
+
+            <h2>Nuestro Menú</h2>
+
+            <div class="menu-filters">
+
+                <button class="filter-btn active" data-category="all">Todo</button>
+                <button class="filter-btn" data-category="sushi">Sushi</button>
+                <button class="filter-btn" data-category="ramen">Ramen</button>
+                <button class="filter-btn" data-category="bebidas">Bebidas</button>
+                <button class="filter-btn" data-category="postres">Postres</button>
+
+            </div>
+
+            <div class="menu-items">
+
+                <div class="menu-item" data-category="sushi">
+
+                    <img src="https://plus.unsplash.com/premium_photo-1723809849978-31e019ac29fc?w=500&auto=format&fit=crop&q=60"
+                        alt="Nigiri">
+
+                    <figcaption>
+                        <h3>Nigiri de Salmón</h3>
+                        <p>Arroz japonés y salmón fresco <span>$150</span></p>
+                    </figcaption>
+
+                </div>
+
+                <div class="menu-item" data-category="ramen">
+
+                    <img src="https://images.pexels.com/photos/31302296/pexels-photo-31302296.jpeg"
+                        alt="Ramen">
+
+                    <figcaption>
+                        <h3>Ramen Tonkotsu</h3>
+                        <p>Caldo intenso con cerdo y huevo <span>$180</span></p>
+                    </figcaption>
+
+                </div>
+
+                <div class="menu-item" data-category="bebidas">
+
+                    <img src="https://images.pexels.com/photos/33829111/pexels-photo-33829111.jpeg"
+                        alt="Té verde">
+
+                    <figcaption>
+                        <h3>Té Verde</h3>
+                        <p>Refrescante y antioxidante <span>$50</span></p>
+                    </figcaption>
+
+                </div>
+
+                <div class="menu-item" data-category="postres">
+
+                    <img src="https://plus.unsplash.com/premium_photo-1700590072727-c98504929014?q=80&w=1170&auto=format&fit=crop"
+                        alt="Mochis">
+
+                    <figcaption>
+                        <h3>Mochis</h3>
+                        <p>Pasteles de arroz japoneses <span>$90</span></p>
+                    </figcaption>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- GALERIA -->
+
+        <section id="galeria" class="gallery">
+
+            <h2>Nuestra Galería</h2>
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1755705515333-b7dfbb7da73c?w=500&auto=format&fit=crop&q=60"
+                        alt="">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1723924822207-23699f618d2a?w=500&auto=format&fit=crop&q=60"
+                        alt="">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1752135534175-44aa59a1bb50?w=500&auto=format&fit=crop&q=60"
+                        alt="">
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1661757275156-54b9f87a1459?w=500&auto=format&fit=crop&q=60"
+                        alt="">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TESTIMONIOS -->
+
+        <section id="testimonials" class="testimonials">
+
+            <h2>Lo que dicen nuestros clientes</h2>
+
+            <div class="testimonial-grid">
+
+                <div class="testimonial-item">
+                    <p>
+                        "El mejor sushi que he probado en la ciudad."
+                    </p>
+                    <span>— Ana M.</span>
+                </div>
+
+                <div class="testimonial-item">
+                    <p>
+                        "El ramen es espectacular.
+                        Me sentí como si estuviera en Japón."
+                    </p>
+                    <span>— Luis P.</span>
+                </div>
+
+                <div class="testimonial-item">
+                    <p>
+                        "Perfecto para una cena especial."
+                    </p>
+                    <span>— Sofía G.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTOS -->
+
+        <section id="productos" class="productos">
+
+            <h2>Nuestros Productos</h2>
+
+            <div class="product-filters">
+
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="tazas">Tazas</button>
+                <button class="filter-btn" data-category="ingredientes">Ingredientes</button>
+                <button class="filter-btn" data-category="bolsas">Bolsas</button>
+
+            </div>
+
+            <div class="product-items">
+
+                <div class="product-item" data-category="tazas">
+
+                    <img src="https://images.unsplash.com/photo-1667060034713-385bc5a099be?q=80&w=1170&auto=format&fit=crop"
+                        alt="">
+
+                    <figcaption>
+                        <h3>Set de Té Japonés</h3>
+                        <p>Cerámica artesanal <span>$550</span></p>
+                    </figcaption>
+
+                </div>
+
+                <div class="product-item" data-category="ingredientes">
+
+                    <img src="https://images.unsplash.com/photo-1730613584902-c2949f7c6012?w=500&auto=format&fit=crop&q=60"
+                        alt="">
+
+                    <figcaption>
+                        <h3>Polvo Matcha</h3>
+                        <p>Ideal para bebidas <span>$400</span></p>
+                    </figcaption>
+
+                </div>
+
+                <div class="product-item" data-category="bolsas">
+
+                    <img src="https://images.unsplash.com/photo-1639450258509-d24e3e1fadc4?q=80&w=687&auto=format&fit=crop"
+                        alt="">
+
+                    <figcaption>
+                        <h3>Bolsa Japonesa</h3>
+                        <p>Bolsa de algodón <span>$250</span></p>
+                    </figcaption>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer id="contacto" class="footer">
+
+        <div class="footer-content">
+
+            <address>
+                Dirección:
+                Av. Pdte. Masaryk 111,
+                Polanco, CDMX
+                <br>
+
+                Teléfono:
+                <a href="tel:+525537225300">
+                    +52 5537225300
+                </a>
+            </address>
+
+            <p class="copyright">
+                © 2025 Restaurante Hana
+            </p>
+
+            <ul class="social">
+
+                <li>
+                    <a href="https://www.instagram.com/evelyn_caardenass/"
+                        aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/evelyn_caardenass/"
+                        aria-label="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
